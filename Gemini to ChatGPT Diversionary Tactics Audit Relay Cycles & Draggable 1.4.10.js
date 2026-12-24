@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Gemini <-> ChatGPT Diversionary Tactics Audit Relay (Cycles & Draggable)
+// @name         Gemini <-> ChatGPT Diversionary Tactics Audit Relay (Cycles & Draggable) 1.4.10
 // @namespace    http://tampermonkey.net/greg-relay-cycles-v1
 // @version      1.4.10
 // @description  One-click relay: sends Gemini's latest reply (or Deep Research report) to a dedicated new ChatGPT tab (leaving existing ChatGPT tabs untouched) for a diversionary-tactics audit, waits for ChatGPT to finish generating, and pastes (optionally submits) ChatGPT's reply back into Gemini. Uses GM_setValue/GM_addValueChangeListener cross-tab bus.
